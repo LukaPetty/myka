@@ -102,7 +102,7 @@ I build Myka with Claude Code and Codex. Having one check the other’s work has
 - **[TwoKnock](https://github.com/LukaPetty/TwoKnock):** two-step phone alerts for [Frigate](https://github.com/blakeblackshear/frigate), quiet first and then loud with an AI description. It’s a cleaned-up copy of what I run, and that copy hasn’t been tested on a real setup yet.
 - **[LookupLantern](https://github.com/LukaPetty/LookupLantern):** a web lookup add-on for Open WebUI that reads only the parts of a page that match the question. It has had one short trial in a real Open WebUI.
 
-More may follow, including the dashboard design one day. My restyled chat screen isn’t on the list, because [Open WebUI’s license](https://github.com/open-webui/open-webui/blob/main/LICENSE) limits changing its name and logo.
+More may follow. My restyled chat screen isn’t on the list, because [Open WebUI’s license](https://github.com/open-webui/open-webui/blob/main/LICENSE) limits changing its name and logo.
 
 ## If you want to build your own
 
