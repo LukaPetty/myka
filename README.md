@@ -4,6 +4,8 @@ Myka is the private AI I built for my household. It runs on two computers at hom
 
 This is a tour of how the pieces fit, what broke along the way and which parts you can already use yourself. It isn’t a product, and there’s no installer. All the names and examples here are made up.
 
+**Want to try it yourself?** Start with [PorchLeaf](https://github.com/LukaPetty/PorchLeaf), an open version of my dashboard with sample data.
+
 ## What it does
 
 Here’s an ordinary day, with two invented people called Sam and Alex:
