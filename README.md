@@ -6,6 +6,12 @@ This is a tour of how the pieces fit, what broke along the way and which parts y
 
 **Want to try it yourself?** Start with [PorchLeaf](https://github.com/LukaPetty/PorchLeaf), an open version of my dashboard with sample data.
 
+<a href="video/myka-welcome.mp4"><img src="images/myka-video.png" alt="Watch the video, 1 minute 18 seconds: a tour of Myka's home page, lists, reminders, chat, voice calls, cameras and colors" width="620"></a>
+
+*Tap the picture to watch. This is my own setup, filled with made-up data. It isn’t something you can download, but the parts further down are.*
+
+*The chat in the video is [Open WebUI](https://github.com/open-webui/open-webui) with my own styling. All credit for the chat app goes to its makers.*
+
 ## What it does
 
 Here’s an ordinary day, with two invented people called Sam and Alex:
