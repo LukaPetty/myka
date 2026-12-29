@@ -4,7 +4,7 @@ Myka is the private AI I built for my household. It runs on two computers at hom
 
 This is a tour of how the pieces fit, what broke along the way and which parts you can already use yourself. It isn’t a product, and there’s no installer. All the names and examples here are made up.
 
-**Want to try it yourself?** Start with [PorchLeaf](https://github.com/LukaPetty/PorchLeaf), an open version of my dashboard with sample data.
+**Want to try it yourself?** Start with [PorchLeaf](https://github.com/Myka-ai-dev/PorchLeaf), an open version of my dashboard with sample data.
 
 https://github.com/user-attachments/assets/a7f39963-516c-4422-b6a9-7e08023d0ddb
 
@@ -105,8 +105,8 @@ I build Myka with Claude Code and Codex. Having one check the other’s work has
 
 ## Parts you can use today
 
-- **[TwoKnock](https://github.com/LukaPetty/TwoKnock):** two-step phone alerts for [Frigate](https://github.com/blakeblackshear/frigate), quiet first and then loud with an AI description. It’s a cleaned-up copy of what I run, and that copy hasn’t been tested on a real setup yet.
-- **[LookupLantern](https://github.com/LukaPetty/LookupLantern):** a web lookup add-on for Open WebUI that reads only the parts of a page that match the question. It has had one short trial in a real Open WebUI.
+- **[TwoKnock](https://github.com/Myka-ai-dev/TwoKnock):** two-step phone alerts for [Frigate](https://github.com/blakeblackshear/frigate), quiet first and then loud with an AI description. It’s a cleaned-up copy of what I run, and that copy hasn’t been tested on a real setup yet.
+- **[LookupLantern](https://github.com/Myka-ai-dev/LookupLantern):** a web lookup add-on for Open WebUI that reads only the parts of a page that match the question. It has had one short trial in a real Open WebUI.
 
 More may follow. My restyled chat screen isn’t on the list, because [Open WebUI’s license](https://github.com/open-webui/open-webui/blob/main/LICENSE) limits changing its name and logo.
 
