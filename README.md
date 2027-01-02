@@ -31,6 +31,18 @@ It also reads documents, searches the web, takes voice calls and reviews music m
 
 *Lists and security. The camera view is a drawing.*
 
+## Use your own AI
+
+Myka itself isn’t a download, but its open parts are, and each can use the AI you run at home. You need a program that runs an AI model at home. [Ollama](https://ollama.com/download) and [LM Studio](https://lmstudio.ai) are two free ones. Install one and download a model in it. Any other server that speaks the OpenAI-style language works too; that one is called **Custom Server** here.
+
+| Part | What the AI does there | How you connect it |
+| --- | --- | --- |
+| [PorchLeaf](https://github.com/Myka-ai-dev/PorchLeaf#use-your-own-ai) | Chats with you | **Connect your AI** in Settings |
+| [TwoKnock](https://github.com/Myka-ai-dev/TwoKnock#use-your-own-ai) | Describes who is at the door | **Connect your AI** on the launcher page. The model has to be able to look at pictures |
+| [LookupLantern](https://github.com/Myka-ai-dev/LookupLantern#use-your-own-ai) | Reads web pages for you | In Open WebUI, under **Connections** |
+
+The buttons look for a program on the same computer, try the model and connect it. There is no file to edit for that. One AI can serve all three.
+
 ## The two computers
 
 The picture shows what runs where.
