@@ -54,7 +54,7 @@ At first, everything ran on the gaming PC. That meant the shopping list disappea
 4. The model writes its answer. If it needs a list, the calendar or a web page, the desktop fetches that and hands it back.
 5. The answer appears on your phone as it’s written.
 
-There is one model, and it takes one request at a time. Chats, camera descriptions and background jobs all share it, and background work gives way to people.
+There is one model. It answers one or several requests at a time, depending on the model and hardware. Chats, camera descriptions and background jobs all share it, and background work gives way to people.
 
 ## Sharing one graphics card with games
 
