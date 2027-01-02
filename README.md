@@ -71,7 +71,7 @@ In Game Mode, Myka says its brain is offline instead of leaving you waiting. Cam
 
 ## The models
 
-The everyday model is a compressed Qwen 4 35B. If memory runs low or it fails to start, Myka switches to Bonsai 2.5 27B, which is smaller. Both run in [llama.cpp](https://github.com/ggml-org/llama.cpp).
+The everyday model is a local model, compressed to fit the graphics card. If memory runs low or it fails to start, Myka switches to a smaller one. Both run in [llama.cpp](https://github.com/ggml-org/llama.cpp).
 
 I compare models on the same household questions, using invented data, before I switch. The newest or biggest model hasn’t always won.
 
