@@ -43,6 +43,8 @@ Myka itself isn’t a download, but its open parts are, and each can use the AI 
 
 The buttons look for a program on the same computer, try the model and connect it. There is no file to edit for that. One AI can serve all three.
 
+The buttons are new. I tested them with pretend AI programs, but not yet with a real Ollama or LM Studio.
+
 ## The two computers
 
 The picture shows what runs where.
